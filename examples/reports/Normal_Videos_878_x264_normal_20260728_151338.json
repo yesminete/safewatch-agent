@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 8.0,
+  "summary": "A person is observed walking along the sidewalk from left to right across the frames. No suspicious or abnormal behavior is detected. The scene remains consistent with normal pedestrian activity.",
+  "evidence": [
+    "Frame 0.0s: A person is visible on the sidewalk.",
+    "Frame 3.0s: The person continues walking along the sidewalk."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "No action required. Continue monitoring.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 9,
+  "scene_context": "Urban street with parked cars and a sidewalk."
+}

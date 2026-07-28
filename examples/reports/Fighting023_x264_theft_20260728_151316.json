@@ -1,0 +1,20 @@
+{
+  "incident_type": "theft",
+  "severity": "high",
+  "start_timestamp": 12.0,
+  "end_timestamp": 27.0,
+  "summary": "A person wearing a cap and dark clothing is seen near the entrance of a store. They appear to be confronted by another individual in a white shirt, possibly a security guard. The confrontation involves physical contact, suggesting an attempt to prevent the person from leaving. The individual in dark clothing manages to exit the store with a bag.",
+  "evidence": [
+    "Frame at 12.0s shows a person in dark clothing near the entrance.",
+    "Frame at 15.0s shows a confrontation with a person in a white shirt.",
+    "Frame at 21.0s shows the person in dark clothing being restrained.",
+    "Frame at 27.0s shows the person exiting with a bag."
+  ],
+  "confidence": 0.9,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Review footage for potential theft and alert security personnel.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "Store entrance with automatic doors and security signage."
+}

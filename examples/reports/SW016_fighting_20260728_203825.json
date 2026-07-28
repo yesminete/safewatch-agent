@@ -1,0 +1,20 @@
+{
+  "incident_type": "fighting",
+  "severity": "high",
+  "start_timestamp": 10.0,
+  "end_timestamp": 18.0,
+  "summary": "A physical altercation occurs between two individuals in a dining area. Initially, the area is calm with people standing and waiting. Suddenly, two individuals engage in a physical confrontation, drawing attention from others present.",
+  "evidence": [
+    "Frame at 10.0s shows individuals standing calmly in line.",
+    "Frame at 12.0s shows two individuals beginning to engage physically.",
+    "Frame at 16.0s shows the altercation escalating with others observing.",
+    "Frame at 18.0s shows continued confrontation between the two individuals."
+  ],
+  "confidence": 0.9,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Dispatch security personnel to the scene immediately to de-escalate the situation.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident takes place in a dining area with tables and a service counter."
+}

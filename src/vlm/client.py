@@ -12,6 +12,7 @@ import numpy as np
 from openai import OpenAI
 
 from src.vlm.prompts import SYSTEM_PROMPT, build_user_prompt
+from src.vlm.fallback_parser import parse_vlm_response, FallbackParseError
 from src.video.sampler import SampledFrame
 from src.video.loader import VideoMetadata
 
@@ -113,21 +114,24 @@ class VLMClient:
                         {"role": "system", "content": SYSTEM_PROMPT},
                         {"role": "user", "content": user_content},
                     ],
-                    max_tokens=1000,
+                    max_tokens=1200,
                     temperature=0.1,   # low temperature for structured output
                     response_format={"type": "json_object"},
                 )
 
                 raw = response.choices[0].message.content.strip()
-                parsed = json.loads(raw)
+
+                # Use the fallback parser — handles markdown fences, trailing
+                # commas, casing issues, and missing optional fields.
+                parsed = parse_vlm_response(raw)
 
                 # Inject metadata the VLM doesn't know about
                 parsed["analyzed_frame_count"] = len(frames)
 
                 return parsed
 
-            except json.JSONDecodeError as e:
-                last_error = f"JSON parse error on attempt {attempt}: {e}"
+            except FallbackParseError as e:
+                last_error = f"Parse error on attempt {attempt}: {e}"
             except Exception as e:
                 last_error = f"API error on attempt {attempt}: {e}"
 

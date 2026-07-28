@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 18.0,
+  "summary": "The scene shows a quiet residential street at night. A car is parked on the side of the road, and two individuals walk past it without any interaction. There is no suspicious or abnormal behavior observed.",
+  "evidence": [
+    "A parked car is visible throughout the frames.",
+    "Two individuals walk past the car without stopping or interacting with it."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "No action needed. Continue monitoring.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "Residential street at night with parked vehicles."
+}

@@ -1,0 +1,19 @@
+{
+  "incident_type": "loitering",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 3.0,
+  "summary": "A person is observed walking along the sidewalk and then stops, appearing to loiter near a parked vehicle. The individual remains in the area for a short duration before leaving the frame.",
+  "evidence": [
+    "Frame at 0.0s shows a person walking on the sidewalk.",
+    "Frame at 1.0s shows the person stopping near a parked vehicle.",
+    "Frame at 2.0s shows the person still near the vehicle, indicating loitering."
+  ],
+  "confidence": 0.8,
+  "false_alarm_likelihood": "medium",
+  "recommended_action": "Monitor the area for further activity. No immediate action required.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 9,
+  "scene_context": "Urban street with parked vehicles on both sides and minimal pedestrian activity."
+}

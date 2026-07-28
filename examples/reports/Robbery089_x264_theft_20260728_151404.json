@@ -1,0 +1,20 @@
+{
+  "incident_type": "theft",
+  "severity": "high",
+  "start_timestamp": 2.0,
+  "end_timestamp": 7.0,
+  "summary": "A person in a blue outfit and helmet approaches a group at a gate. The individual snatches a bag from a person in a light-colored outfit and runs away. The victim and another person attempt to pursue the thief.",
+  "evidence": [
+    "Frame at 2.0s shows a person in blue approaching the group.",
+    "Frame at 4.0s shows the person in blue grabbing a bag from the individual in light-colored clothing.",
+    "Frame at 5.0s shows the person in blue running away with the bag.",
+    "Frame at 6.0s shows the victim and another person attempting to chase the thief."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Alert security personnel to review the footage and take appropriate action.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident occurs at a gated entrance with a vehicle parked nearby."
+}

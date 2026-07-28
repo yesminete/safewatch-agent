@@ -61,7 +61,7 @@ def build_user_prompt(
         video_filename:   Name of the video file being analyzed.
     """
     ts_str = ", ".join(f"{t:.1f}s" for t in frame_timestamps)
-    return f"""Analyze the following {len(frame_timestamps)} surveillance frames from clip '{video_filename}'.
+    return f"""Analyze the following {len(frame_timestamps)} surveillance frames from the provided clip .
 
 Video duration: {video_duration:.1f} seconds
 Frame timestamps: [{ts_str}]

@@ -1,0 +1,17 @@
+clip_id,filename,ground_truth_type,ground_truth_severity,processing_time_s,frame_count,error,json_valid,predicted_type,predicted_severity,confidence,false_alarm_likelihood,needs_human_review,evidence_count,summary_length,type_correct,has_scene_context,completeness_score
+SW001,Normal_Videos_345_x264.mp4,normal,low,7.25,7,,True,normal,low,0.95,low,False,2,238,True,True,1.0
+SW002,Normal_Videos_745_x264.mp4,normal,low,6.19,10,,True,normal,low,0.95,low,False,2,254,True,True,1.0
+SW003,Normal_Videos_878_x264.mp4,normal,low,5.22,9,,True,loitering,low,0.8,medium,False,3,188,False,True,1.0
+SW004,Normal_Videos_881_x264.mp4,normal,low,4.65,8,,True,normal,low,0.95,low,False,2,266,True,True,1.0
+SW005,Normal_Videos_889_x264.mp4,normal,low,4.95,10,,True,normal,low,0.95,low,False,2,213,True,True,1.0
+SW006,Robbery068_x264.mp4,robbery,high,5.64,10,,True,theft,high,0.95,low,True,4,217,False,True,1.0
+SW007,Robbery089_x264.mp4,robbery,high,5.29,10,,True,theft,high,0.95,low,True,3,226,False,True,1.0
+SW008,Robbery104_x264.mp4,robbery,critical,5.0,10,,True,fighting,high,0.9,low,True,4,341,False,True,1.0
+SW009,Robbery116_x264.mp4,robbery,high,4.84,10,,True,normal,low,0.95,low,False,2,275,False,True,1.0
+SW010,Robbery147_x264.mp4,robbery,high,5.33,10,,True,robbery,critical,0.95,low,True,3,270,True,True,1.0
+SW011,Vandalism006_x264.mp4,vandalism,medium,5.18,10,,True,loitering,medium,0.85,medium,True,2,212,False,True,1.0
+SW012,Vandalism026_x264.mp4,vandalism,medium,6.41,10,,True,vandalism,medium,0.95,low,True,2,173,True,True,1.0
+SW013,Vandalism032_x264.mp4,vandalism,high,4.38,10,,True,normal,low,0.95,low,False,2,258,False,True,1.0
+SW014,Fighting018_x264.mp4,fighting,high,6.36,10,,True,robbery,high,0.95,low,True,4,237,False,True,1.0
+SW015,Fighting023_x264.mp4,fighting,high,5.16,10,,True,fighting,high,0.9,low,True,4,252,True,True,1.0
+SW016,Fighting038_x264.mp4,fighting,critical,5.03,10,,True,fighting,high,0.9,low,True,4,234,True,True,1.0

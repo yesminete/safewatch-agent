@@ -1,0 +1,19 @@
+{
+  "incident_type": "robbery",
+  "severity": "critical",
+  "start_timestamp": 12.0,
+  "end_timestamp": 24.0,
+  "summary": "A person in a sleeveless shirt approaches the counter and appears to threaten the cashier with a firearm. The individual then moves behind the counter, suggesting a robbery is taking place. The situation escalates quickly and seems to involve the use of force or threat.",
+  "evidence": [
+    "Frame at 12.0s shows the individual approaching the counter.",
+    "Frame at 15.0s shows the individual brandishing a firearm.",
+    "Frame at 18.0s shows the individual moving behind the counter."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Immediately alert law enforcement and secure the area.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident occurs in a retail store environment with a visible counter and cashier area."
+}

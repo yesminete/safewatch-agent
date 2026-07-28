@@ -1,0 +1,18 @@
+{
+  "incident_type": "vandalism",
+  "severity": "medium",
+  "start_timestamp": 12.0,
+  "end_timestamp": 24.0,
+  "summary": "An individual approached the building and sprayed a substance onto the exterior walls. The person appeared to be deliberately defacing the property before leaving the scene.",
+  "evidence": [
+    "Frame at 15.0s shows the individual approaching with a spray can.",
+    "Frames from 18.0s to 24.0s show the individual spraying the wall."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Review footage for identification and notify local authorities.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The scene is an outdoor area adjacent to a building, likely a sidewalk or entrance area."
+}

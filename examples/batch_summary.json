@@ -1,0 +1,34 @@
+{
+  "run_timestamp": "2026-07-28T20:38:25.267961",
+  "total_clips": 16,
+  "valid_reports": 16,
+  "json_validity_rate": 1.0,
+  "type_accuracy": 0.5,
+  "avg_confidence": 0.925,
+  "avg_completeness": 1.0,
+  "avg_evidence_count": 2.81,
+  "avg_processing_time_s": 5.43,
+  "per_category": {
+    "normal": {
+      "total": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    "robbery": {
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    "vandalism": {
+      "total": 3,
+      "correct": 1,
+      "accuracy": 0.333
+    },
+    "fighting": {
+      "total": 3,
+      "correct": 2,
+      "accuracy": 0.667
+    }
+  },
+  "failed_clips": []
+}

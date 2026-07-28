@@ -1,0 +1,17 @@
+clip_id,filename,ground_truth_type,ground_truth_severity,split,notes
+SW001,Normal_Videos_345_x264.mp4,normal,low,eval,Empty corridor
+SW002,Normal_Videos_745_x264.mp4,normal,low,eval,Parking lot daytime
+SW003,Normal_Videos_878_x264.mp4,normal,low,eval,Store entrance
+SW004,Normal_Videos_881_x264.mp4,normal,low,eval,Office hallway
+SW005,Normal_Videos_889_x264.mp4,normal,low,eval,Street sidewalk
+SW006,Robbery068_x264.mp4,robbery,high,eval,ATM robbery
+SW007,Robbery089_x264.mp4,robbery,high,eval,Street mugging
+SW008,Robbery104_x264.mp4,robbery,critical,eval,Armed store robbery
+SW009,Robbery116_x264.mp4,robbery,high,eval,Bag snatch
+SW010,Robbery147_x264.mp4,robbery,high,eval,Car robbery
+SW011,Vandalism006_x264.mp4,vandalism,medium,eval,Graffiti on wall
+SW012,Vandalism026_x264.mp4,vandalism,medium,eval,Property damage
+SW013,Vandalism032_x264.mp4,vandalism,high,eval,Vehicle vandalism
+SW014,Fighting018_x264.mp4,fighting,high,eval,Street brawl
+SW015,Fighting023_x264.mp4,fighting,high,eval,Two-person altercation
+SW016,Fighting038_x264.mp4,fighting,critical,eval,Group fight

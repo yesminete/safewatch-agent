@@ -1,0 +1,18 @@
+{
+  "incident_type": "loitering",
+  "severity": "medium",
+  "start_timestamp": 0.0,
+  "end_timestamp": 18.0,
+  "summary": "A person is observed sitting on a bench outside a building for an extended period without any apparent purpose. The individual remains seated for several frames and then stands up, carrying a bag, and walks away.",
+  "evidence": [
+    "Frame at 0.0s shows a person sitting on a bench.",
+    "Frame at 18.0s shows the person standing up and walking away with a bag."
+  ],
+  "confidence": 0.85,
+  "false_alarm_likelihood": "medium",
+  "recommended_action": "Monitor the area for further activity and review additional footage if available.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The scene is outside a building with a bench and parking area visible."
+}

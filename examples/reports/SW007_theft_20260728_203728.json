@@ -1,0 +1,19 @@
+{
+  "incident_type": "theft",
+  "severity": "high",
+  "start_timestamp": 2.0,
+  "end_timestamp": 7.0,
+  "summary": "A person in a blue helmet snatches a bag from an individual in a blue sari. The incident occurs near a gate where the individuals are initially standing. The person in the helmet quickly flees the scene after grabbing the bag.",
+  "evidence": [
+    "Frame at 2.0s shows individuals standing near a gate.",
+    "Frame at 4.0s shows the person in the helmet grabbing the bag.",
+    "Frame at 5.0s shows the person in the helmet running away with the bag."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Review the footage for further details and alert security personnel to investigate the incident.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The scene is outside near a gate, possibly an entrance to a building or compound."
+}

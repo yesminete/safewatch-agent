@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 7.0,
+  "summary": "The scene shows a busy entrance area with multiple individuals walking in and out. People are moving in an orderly fashion without any signs of distress or unusual behavior. The environment appears to be a public building entrance, possibly a mall or office complex.",
+  "evidence": [
+    "Individuals are seen entering and exiting through the main entrance.",
+    "No signs of conflict or suspicious behavior are observed across the frames."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Continue monitoring the area as part of routine surveillance.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 8,
+  "scene_context": "The location is a public building entrance with a steady flow of pedestrian traffic."
+}

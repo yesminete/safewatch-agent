@@ -1,0 +1,20 @@
+{
+  "incident_type": "theft",
+  "severity": "high",
+  "start_timestamp": 3.0,
+  "end_timestamp": 9.0,
+  "summary": "Two individuals entered the store and proceeded to take items from the shelves. One individual is seen placing items into a bag while the other appears to be acting as a lookout. The actions suggest coordinated theft.",
+  "evidence": [
+    "Frame at 3.0s shows an individual entering the store.",
+    "Frame at 5.0s shows the individual taking items from the shelf.",
+    "Frame at 7.0s shows the individual placing items into a bag.",
+    "Frame at 9.0s shows both individuals leaving the area quickly."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Alert security personnel and review additional footage for further evidence.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The scene is a small convenience store with shelves stocked with various items."
+}

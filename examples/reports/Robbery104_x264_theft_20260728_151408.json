@@ -1,0 +1,21 @@
+{
+  "incident_type": "theft",
+  "severity": "high",
+  "start_timestamp": 0.0,
+  "end_timestamp": 45.0,
+  "summary": "A person is seen running towards a parked vehicle at a gas station. The individual appears to take something from the vehicle and then runs away. A car arrives shortly after, possibly to pick up the individual.",
+  "evidence": [
+    "Frame at 0.0s shows a person running towards the vehicle.",
+    "Frame at 5.0s shows the person near the vehicle.",
+    "Frame at 10.0s shows the person interacting with the vehicle.",
+    "Frame at 35.0s shows a car arriving at the scene.",
+    "Frame at 45.0s shows the person running away from the vehicle."
+  ],
+  "confidence": 0.9,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Review the footage for further details and alert security personnel to investigate the incident.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident takes place at a gas station during nighttime."
+}

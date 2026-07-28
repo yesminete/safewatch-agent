@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 9.0,
+  "summary": "The scene takes place in a retail store with several customers and staff present. Customers are seen browsing and interacting with the cashier. No suspicious or abnormal behavior is observed throughout the frames.",
+  "evidence": [
+    "Multiple customers are browsing the aisles and approaching the counter.",
+    "A cashier is present behind the counter, interacting with customers."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Continue monitoring as part of routine surveillance.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "Retail store with aisles and a checkout counter."
+}

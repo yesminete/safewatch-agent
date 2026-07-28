@@ -1,0 +1,20 @@
+{
+  "incident_type": "robbery",
+  "severity": "high",
+  "start_timestamp": 4.0,
+  "end_timestamp": 24.0,
+  "summary": "A person attempted to rob another individual in a corridor. The victim successfully defended themselves using martial arts, causing the assailant to fall to the ground. The assailant remained on the ground as other individuals passed by.",
+  "evidence": [
+    "Frame at 4.0s shows the assailant approaching the victim.",
+    "Frame at 8.0s shows the victim defending themselves, causing the assailant to fall.",
+    "Frame at 12.0s shows the assailant on the ground.",
+    "Frame at 24.0s shows the assailant still on the ground as others pass by."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Review the footage for further details and alert security personnel to the incident.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident occurred in a corridor with several individuals present."
+}

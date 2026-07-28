@@ -1,0 +1,18 @@
+{
+  "incident_type": "vandalism",
+  "severity": "medium",
+  "start_timestamp": 12.0,
+  "end_timestamp": 24.0,
+  "summary": "An individual approached the building and used spray paint to deface the exterior wall. The person was wearing a hooded garment and carried a backpack. After completing the act, the individual left the scene.",
+  "evidence": [
+    "Frame at 15.0s shows the individual approaching the building.",
+    "Frames at 18.0s and 21.0s show the individual spraying paint on the wall."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Review footage for identification and report to authorities.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident occurred in an outdoor area adjacent to a building, likely a sidewalk or entrance area."
+}

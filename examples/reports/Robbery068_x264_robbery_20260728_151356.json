@@ -1,0 +1,20 @@
+{
+  "incident_type": "robbery",
+  "severity": "critical",
+  "start_timestamp": 3.0,
+  "end_timestamp": 9.0,
+  "summary": "Two individuals entered the store, one of whom approached the shelves and began taking items. The other individual appeared to act as a lookout. The first individual concealed items in their clothing before both exited the store.",
+  "evidence": [
+    "Frame at 3.0s shows an individual entering the store.",
+    "Frame at 6.0s shows the individual taking items from the shelf.",
+    "Frame at 8.0s shows the individual concealing items in their clothing.",
+    "Frame at 9.0s shows both individuals leaving the store."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Alert authorities immediately and review additional footage for further evidence.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident takes place in a small convenience store with shelves stocked with various goods."
+}

@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 9.0,
+  "summary": "The scene takes place in a bowling alley. Several individuals are engaged in a game of bowling. One person is seen preparing to bowl, while others are seated and watching. The environment appears calm and typical for a recreational setting.",
+  "evidence": [
+    "Individuals are seated and watching a bowling game.",
+    "One person is actively participating in bowling, preparing to release the ball."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "No action needed. Continue monitoring.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "Indoor bowling alley with multiple lanes and spectators."
+}

@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 9.0,
+  "summary": "The scene takes place in a bowling alley where several individuals are engaged in a game of bowling. People are seated and standing, watching the game and participating. There is no indication of any suspicious or abnormal behavior throughout the frames.",
+  "evidence": [
+    "Individuals are seen bowling and observing the game.",
+    "No signs of distress or unusual activity are observed."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "No action required. Continue monitoring.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "Indoor bowling alley with multiple lanes and spectators."
+}

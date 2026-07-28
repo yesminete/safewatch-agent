@@ -1,0 +1,20 @@
+{
+  "incident_type": "fighting",
+  "severity": "high",
+  "start_timestamp": 0.0,
+  "end_timestamp": 45.0,
+  "summary": "The sequence of frames shows an altercation between two individuals at a gas station. Initially, one person is seen approaching another near the gas pumps. A physical confrontation ensues, with one individual appearing to strike the other. The altercation continues until a vehicle arrives, at which point the situation seems to de-escalate.",
+  "evidence": [
+    "Frame at 0.0s shows one person approaching another near the gas pumps.",
+    "Frame at 5.0s shows the two individuals in close proximity, suggesting a confrontation.",
+    "Frame at 10.0s shows physical contact between the two individuals.",
+    "Frame at 35.0s shows a vehicle arriving, possibly interrupting the altercation."
+  ],
+  "confidence": 0.9,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Dispatch security personnel to the location immediately to ensure safety and gather more information.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident takes place at a gas station during nighttime, with minimal activity in the surrounding area."
+}

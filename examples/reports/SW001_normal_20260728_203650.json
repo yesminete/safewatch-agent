@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 6.0,
+  "summary": "The scene takes place in a hotel lobby where two individuals are interacting with a receptionist at the front desk. Another person is standing nearby, possibly waiting. No suspicious or abnormal behavior is observed throughout the frames.",
+  "evidence": [
+    "Two individuals are engaged in conversation with the receptionist at the desk.",
+    "A third person is standing at a distance, observing or waiting."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "No action required. Continue monitoring.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 7,
+  "scene_context": "Hotel lobby with a reception desk and seating area."
+}

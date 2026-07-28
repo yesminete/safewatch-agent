@@ -1,0 +1,20 @@
+{
+  "incident_type": "robbery",
+  "severity": "critical",
+  "start_timestamp": 12.0,
+  "end_timestamp": 24.0,
+  "summary": "An individual in a sleeveless shirt approaches the counter and draws a firearm, pointing it at the cashier. The cashier appears to comply with the demands, and the individual leaves the scene shortly after. The incident occurs in a retail store environment.",
+  "evidence": [
+    "Frame at 12.0s shows the individual approaching the counter.",
+    "Frame at 15.0s shows the individual drawing a firearm and pointing it at the cashier.",
+    "Frame at 18.0s shows the cashier complying with the demands.",
+    "Frame at 24.0s shows the individual leaving the scene."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Immediately alert law enforcement and secure the area. Review additional footage for further evidence.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "Retail store with a visible counter and cashier area."
+}

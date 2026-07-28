@@ -1,0 +1,18 @@
+{
+  "incident_type": "fighting",
+  "severity": "high",
+  "start_timestamp": 10.0,
+  "end_timestamp": 18.0,
+  "summary": "The scene takes place in a cafe or restaurant setting. Initially, people are standing in line and waiting. Around the 10-second mark, a physical altercation begins between two individuals. The altercation continues with visible aggressive postures and movements until the end of the observed frames.",
+  "evidence": [
+    "At 10.0 seconds, two individuals begin to engage in a physical confrontation.",
+    "By 18.0 seconds, the confrontation is ongoing with aggressive stances and movements."
+  ],
+  "confidence": 0.9,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Dispatch security personnel to intervene and de-escalate the situation immediately.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The environment is a cafe or restaurant with several patrons present."
+}

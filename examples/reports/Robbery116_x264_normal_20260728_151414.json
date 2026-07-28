@@ -1,0 +1,18 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 9.0,
+  "summary": "The frames show a room with a checkered floor and some furniture. A person is seated at a desk throughout the sequence, appearing to be engaged in work or study. Another individual enters the room with a dog towards the end of the sequence. No suspicious or abnormal behavior is observed.",
+  "evidence": [
+    "A person is seated at a desk from the beginning to the end of the sequence.",
+    "Another individual enters the room with a dog at around 7.0 seconds."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "No action needed. Continue to monitor the area.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "An indoor room with a checkered floor, desk, and chairs."
+}

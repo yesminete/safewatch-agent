@@ -2,3 +2,12 @@ git+https://github.com/huggingface/transformers
 accelerate
 qwen-vl-utils[decord]==0.0.8
 torchvision
+openai>=1.30.0
+opencv-python>=4.9.0
+Pillow>=10.0.0
+pydantic>=2.0.0
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+numpy>=1.26.0
+tqdm>=4.66.0
+

@@ -1,0 +1,20 @@
+{
+  "incident_type": "fighting",
+  "severity": "high",
+  "start_timestamp": 12.0,
+  "end_timestamp": 27.0,
+  "summary": "A confrontation occurs between two individuals near the entrance of a building. One person appears to be physically restraining or pushing the other against the wall. The altercation continues for several seconds before one individual leaves the scene.",
+  "evidence": [
+    "At 12.0s, an individual is seen near the entrance.",
+    "At 15.0s, another person approaches and engages in a physical confrontation.",
+    "At 18.0s, the confrontation intensifies with one person being pushed against the wall.",
+    "At 27.0s, one individual exits the scene."
+  ],
+  "confidence": 0.9,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Security personnel should review the footage and possibly intervene to ensure safety.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident takes place at the entrance of a building, possibly a store or office, with automatic sliding doors."
+}

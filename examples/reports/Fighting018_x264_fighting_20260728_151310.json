@@ -1,0 +1,18 @@
+{
+  "incident_type": "fighting",
+  "severity": "high",
+  "start_timestamp": 2.7,
+  "end_timestamp": 11.7,
+  "summary": "Two individuals engage in a physical altercation in a corridor. One person approaches another aggressively, leading to a confrontation. The altercation escalates with one person being knocked to the ground while others in the vicinity observe or move away.",
+  "evidence": [
+    "At 2.7s, two individuals are seen facing each other in the corridor.",
+    "By 6.7s, one individual is on the ground while others are nearby, indicating a physical altercation."
+  ],
+  "confidence": 0.95,
+  "false_alarm_likelihood": "low",
+  "recommended_action": "Dispatch security personnel to the scene immediately to de-escalate the situation and provide assistance.",
+  "needs_human_review": true,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 10,
+  "scene_context": "The incident occurs in a dimly lit corridor with several people present."
+}
