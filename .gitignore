@@ -38,3 +38,7 @@ checkpoints/
 
 # Secrets
 .env
+
+# large data files
+data/test_videos/
+*.mp4
