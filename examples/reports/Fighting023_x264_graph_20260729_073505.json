@@ -1,0 +1,225 @@
+{
+  "nodes": [
+    {
+      "node_id": "E001",
+      "node_type": "evidence",
+      "label": "E001: Person wearing dark clothing and a white cap entering through the door.",
+      "metadata": {
+        "timestamp": 4.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E003",
+      "node_type": "evidence",
+      "label": "E003: Bag held by the person in dark clothing.",
+      "metadata": {
+        "timestamp": 4.0,
+        "confidence": 0.85,
+        "type": "object"
+      }
+    },
+    {
+      "node_id": "E004",
+      "node_type": "evidence",
+      "label": "E004: Person in dark clothing walking towards the entrance.",
+      "metadata": {
+        "timestamp": 4.0,
+        "confidence": 0.9,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E008",
+      "node_type": "evidence",
+      "label": "E008: Entrance area of the supermarket.",
+      "metadata": {
+        "timestamp": 4.0,
+        "confidence": 0.9,
+        "type": "location"
+      }
+    },
+    {
+      "node_id": "E009",
+      "node_type": "evidence",
+      "label": "E009: Indoor lighting, clear visibility.",
+      "metadata": {
+        "timestamp": 4.0,
+        "confidence": 0.9,
+        "type": "environment"
+      }
+    },
+    {
+      "node_id": "E002",
+      "node_type": "evidence",
+      "label": "E002: Person in a white shirt confronting the person in dark clothing.",
+      "metadata": {
+        "timestamp": 8.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E005",
+      "node_type": "evidence",
+      "label": "E005: Confrontation between the two individuals.",
+      "metadata": {
+        "timestamp": 8.0,
+        "confidence": 0.9,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E006",
+      "node_type": "evidence",
+      "label": "E006: Person in white shirt restraining the person in dark clothing.",
+      "metadata": {
+        "timestamp": 12.0,
+        "confidence": 0.9,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E007",
+      "node_type": "evidence",
+      "label": "E007: Person in dark clothing moving towards the exit.",
+      "metadata": {
+        "timestamp": 16.0,
+        "confidence": 0.85,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "R001",
+      "node_type": "relation",
+      "label": "R001: [spatial_contact] Physical contact between the person in white shirt and t…",
+      "metadata": {
+        "type": "spatial_contact",
+        "timestamp_start": 8.0,
+        "timestamp_end": 12.0,
+        "confidence": 0.9
+      }
+    },
+    {
+      "node_id": "R002",
+      "node_type": "relation",
+      "label": "R002: [state_change] Person in dark clothing moves from being restrained to movi…",
+      "metadata": {
+        "type": "state_change",
+        "timestamp_start": 12.0,
+        "timestamp_end": 16.0,
+        "confidence": 0.85
+      }
+    },
+    {
+      "node_id": "H1",
+      "node_type": "hypothesis",
+      "label": "H1: suspicious_behavior (72%)",
+      "metadata": {
+        "confidence": 0.7200000000000001,
+        "incident_type": "suspicious_behavior"
+      }
+    },
+    {
+      "node_id": "V1",
+      "node_type": "verification",
+      "label": "Verifier: REJECT (Δ-0.72)",
+      "metadata": {
+        "decision": "reject",
+        "final_confidence": 0.0,
+        "confidence_delta": -0.7200000000000001,
+        "evidence_strength": "weak"
+      }
+    },
+    {
+      "node_id": "DECISION",
+      "node_type": "decision",
+      "label": "Escalation: LOG_ONLY",
+      "metadata": {
+        "level": "log_only",
+        "urgency_seconds": null
+      }
+    },
+    {
+      "node_id": "REPORT",
+      "node_type": "report",
+      "label": "Report: NORMAL",
+      "metadata": {
+        "incident_type": "normal"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_id": "E001",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E002",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E006",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E007",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "E003",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "E004",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "R001",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "H1",
+      "to_id": "V1",
+      "label": "reject"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "E003",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "E004",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "DECISION",
+      "to_id": "REPORT",
+      "label": "generates"
+    }
+  ]
+}

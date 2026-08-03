@@ -1,0 +1,24 @@
+flowchart TD
+    E001["E001: Person standing in the foreground, holding a bag."]:::evidence
+    E002["E002: Person kneeling on the ground."]:::evidence
+    E003["E003: Person standing in the background, near the wall."]:::evidence
+    E005["E005: Underground passageway."]:::evidence
+    E006["E006: Dim lighting, camera angle from the side."]:::evidence
+    E004["E004: Person on the ground."]:::evidence
+    R001["R001: [causal_sequence] Person kneeling on the ground at 8s "]:::relation
+    H1["H1: unknown (0%)"]:::hypothesis
+    V1["Verifier: REJECT (Δ+0.00)"]:::verification
+    DECISION["Escalation: LOG_ONLY"]:::decision
+    REPORT["Report: NORMAL"]:::report
+    E002 -->|involved_in| R001
+    E004 -->|involved_in| R001
+    E001 -->|supports| H1
+    H1 -->|reject| V1
+    E001 -->|weak| V1
+    DECISION -->|generates| REPORT
+    classDef evidence     fill:#3498db,color:#fff,stroke:#2980b9
+    classDef relation     fill:#1abc9c,color:#fff,stroke:#16a085
+    classDef hypothesis   fill:#e67e22,color:#fff,stroke:#d35400
+    classDef verification fill:#9b59b6,color:#fff,stroke:#8e44ad
+    classDef decision     fill:#e74c3c,color:#fff,stroke:#c0392b
+    classDef report       fill:#27ae60,color:#fff,stroke:#229954

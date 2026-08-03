@@ -1,0 +1,243 @@
+{
+  "people": [
+    {
+      "id": 1,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "person",
+      "description": "Person walking towards another person",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "person",
+      "description": "Person standing near the wall",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp": 6.0,
+      "frame_index": 2,
+      "type": "person",
+      "description": "Person approaching from the background",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 4,
+      "timestamp": 10.0,
+      "frame_index": 4,
+      "type": "person",
+      "description": "Person on the ground",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 5,
+      "timestamp": 14.0,
+      "frame_index": 5,
+      "type": "person",
+      "description": "Person running away",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 6,
+      "timestamp": 24.0,
+      "frame_index": 9,
+      "type": "person",
+      "description": "Person walking past the scene",
+      "confidence": 0.8,
+      "source": "observer"
+    }
+  ],
+  "objects": [],
+  "actions": [
+    {
+      "id": 7,
+      "timestamp": 8.0,
+      "frame_index": 3,
+      "type": "action",
+      "description": "Contact between two people",
+      "confidence": 0.85,
+      "source": "observer"
+    },
+    {
+      "id": 8,
+      "timestamp": 10.0,
+      "frame_index": 4,
+      "type": "action",
+      "description": "Person falling to the ground",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 9,
+      "timestamp": 14.0,
+      "frame_index": 5,
+      "type": "action",
+      "description": "Person running away from the scene",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "locations": [
+    {
+      "id": 10,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "location",
+      "description": "Corridor",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "environment": [
+    {
+      "id": 11,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "environment",
+      "description": "Dim lighting",
+      "confidence": 0.8,
+      "source": "observer"
+    }
+  ],
+  "uncertain_observations": [],
+  "timeline": [
+    {
+      "id": 1,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "person",
+      "description": "Person walking towards another person",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "person",
+      "description": "Person standing near the wall",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 10,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "location",
+      "description": "Corridor",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 11,
+      "timestamp": 2.0,
+      "frame_index": 1,
+      "type": "environment",
+      "description": "Dim lighting",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp": 6.0,
+      "frame_index": 2,
+      "type": "person",
+      "description": "Person approaching from the background",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 7,
+      "timestamp": 8.0,
+      "frame_index": 3,
+      "type": "action",
+      "description": "Contact between two people",
+      "confidence": 0.85,
+      "source": "observer"
+    },
+    {
+      "id": 4,
+      "timestamp": 10.0,
+      "frame_index": 4,
+      "type": "person",
+      "description": "Person on the ground",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 8,
+      "timestamp": 10.0,
+      "frame_index": 4,
+      "type": "action",
+      "description": "Person falling to the ground",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 5,
+      "timestamp": 14.0,
+      "frame_index": 5,
+      "type": "person",
+      "description": "Person running away",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 9,
+      "timestamp": 14.0,
+      "frame_index": 5,
+      "type": "action",
+      "description": "Person running away from the scene",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 6,
+      "timestamp": 24.0,
+      "frame_index": 9,
+      "type": "person",
+      "description": "Person walking past the scene",
+      "confidence": 0.8,
+      "source": "observer"
+    }
+  ],
+  "relations": [
+    {
+      "id": 1,
+      "timestamp_start": 8.0,
+      "timestamp_end": 10.0,
+      "relation_type": "causal_sequence",
+      "description": "Following contact between two people, one person falls to the ground",
+      "involved_evidence": [
+        1,
+        2,
+        7,
+        8
+      ],
+      "confidence": 0.85,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp_start": 10.0,
+      "timestamp_end": 14.0,
+      "relation_type": "departure",
+      "description": "Person runs away after another person falls",
+      "involved_evidence": [
+        4,
+        5,
+        9
+      ],
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ]
+}

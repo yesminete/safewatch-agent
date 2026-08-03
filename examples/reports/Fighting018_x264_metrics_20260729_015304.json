@@ -1,0 +1,25 @@
+{
+  "hypotheses_generated": 1,
+  "hypotheses_accepted": 0,
+  "hypotheses_rejected": 1,
+  "hypotheses_needs_review": 0,
+  "suppression_rate": 1.0,
+  "total_evidence": 6,
+  "total_relations": 1,
+  "avg_evidence_per_hypothesis": 1.0,
+  "avg_relations_per_hypothesis": 0.0,
+  "evidence_utilization_rate": 0.1667,
+  "relation_utilization_rate": 0.0,
+  "high_confidence_evidence": 6,
+  "verifier_confidence_delta": 0.0,
+  "escalation_level": "log_only",
+  "escalation_justified": false,
+  "total_api_calls": 5,
+  "total_duration_s": 12.88,
+  "confidence_distribution": {
+    "very_low": 1,
+    "low": 0,
+    "medium": 0,
+    "high": 0
+  }
+}

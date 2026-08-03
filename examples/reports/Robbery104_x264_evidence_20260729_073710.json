@@ -1,0 +1,200 @@
+{
+  "people": [
+    {
+      "id": 1,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in dark clothing running towards the gas station",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person standing near the gas pump",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "objects": [
+    {
+      "id": 3,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "object",
+      "description": "Gas pump",
+      "confidence": 0.95,
+      "source": "observer"
+    },
+    {
+      "id": 4,
+      "timestamp": 32.0,
+      "frame_index": 12,
+      "type": "object",
+      "description": "Vehicle approaching the gas station",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "actions": [
+    {
+      "id": 5,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "action",
+      "description": "Running",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 6,
+      "timestamp": 10.0,
+      "frame_index": 4,
+      "type": "action",
+      "description": "Person near gas pump falls to the ground",
+      "confidence": 0.85,
+      "source": "observer"
+    }
+  ],
+  "locations": [
+    {
+      "id": 7,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Gas station",
+      "confidence": 0.95,
+      "source": "observer"
+    }
+  ],
+  "environment": [
+    {
+      "id": 8,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "environment",
+      "description": "Nighttime with artificial lighting",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "uncertain_observations": [],
+  "timeline": [
+    {
+      "id": 1,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in dark clothing running towards the gas station",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person standing near the gas pump",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "object",
+      "description": "Gas pump",
+      "confidence": 0.95,
+      "source": "observer"
+    },
+    {
+      "id": 5,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "action",
+      "description": "Running",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 7,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Gas station",
+      "confidence": 0.95,
+      "source": "observer"
+    },
+    {
+      "id": 8,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "environment",
+      "description": "Nighttime with artificial lighting",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 6,
+      "timestamp": 10.0,
+      "frame_index": 4,
+      "type": "action",
+      "description": "Person near gas pump falls to the ground",
+      "confidence": 0.85,
+      "source": "observer"
+    },
+    {
+      "id": 4,
+      "timestamp": 32.0,
+      "frame_index": 12,
+      "type": "object",
+      "description": "Vehicle approaching the gas station",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "relations": [
+    {
+      "id": 1,
+      "timestamp_start": 0.0,
+      "timestamp_end": 10.0,
+      "relation_type": "convergence",
+      "description": "Person in dark clothing runs towards person near gas pump",
+      "involved_evidence": [
+        1,
+        2
+      ],
+      "confidence": 0.88,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp_start": 10.0,
+      "timestamp_end": 14.0,
+      "relation_type": "causal_sequence",
+      "description": "Following convergence, person near gas pump falls to the ground",
+      "involved_evidence": [
+        2,
+        6
+      ],
+      "confidence": 0.85,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp_start": 32.0,
+      "timestamp_end": 38.0,
+      "relation_type": "convergence",
+      "description": "Vehicle approaches the gas station",
+      "involved_evidence": [
+        4,
+        7
+      ],
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ]
+}

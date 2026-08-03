@@ -1,0 +1,36 @@
+flowchart TD
+    E001["E001: Person wearing dark clothing and a white cap entering "]:::evidence
+    E003["E003: Bag held by the person in dark clothing."]:::evidence
+    E004["E004: Person in dark clothing walking towards the entrance."]:::evidence
+    E008["E008: Entrance area of the supermarket."]:::evidence
+    E009["E009: Indoor lighting, clear visibility."]:::evidence
+    E002["E002: Person in a white shirt confronting the person in dark"]:::evidence
+    E005["E005: Confrontation between the two individuals."]:::evidence
+    E006["E006: Person in white shirt restraining the person in dark c"]:::evidence
+    E007["E007: Person in dark clothing moving towards the exit."]:::evidence
+    R001["R001: [spatial_contact] Physical contact between the person "]:::relation
+    R002["R002: [state_change] Person in dark clothing moves from bein"]:::relation
+    H1["H1: suspicious_behavior (72%)"]:::hypothesis
+    V1["Verifier: REJECT (Δ-0.72)"]:::verification
+    DECISION["Escalation: LOG_ONLY"]:::decision
+    REPORT["Report: NORMAL"]:::report
+    E001 -->|involved_in| R001
+    E002 -->|involved_in| R001
+    E001 -->|involved_in| R002
+    E006 -->|involved_in| R002
+    E007 -->|involved_in| R002
+    E001 -->|supports| H1
+    E003 -->|supports| H1
+    E004 -->|supports| H1
+    R001 -->|supports| H1
+    H1 -->|reject| V1
+    E001 -->|weak| V1
+    E003 -->|weak| V1
+    E004 -->|weak| V1
+    DECISION -->|generates| REPORT
+    classDef evidence     fill:#3498db,color:#fff,stroke:#2980b9
+    classDef relation     fill:#1abc9c,color:#fff,stroke:#16a085
+    classDef hypothesis   fill:#e67e22,color:#fff,stroke:#d35400
+    classDef verification fill:#9b59b6,color:#fff,stroke:#8e44ad
+    classDef decision     fill:#e74c3c,color:#fff,stroke:#c0392b
+    classDef report       fill:#27ae60,color:#fff,stroke:#229954

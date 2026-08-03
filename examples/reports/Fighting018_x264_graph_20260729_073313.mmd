@@ -1,0 +1,40 @@
+flowchart TD
+    E001["E001: Person walking towards another person"]:::evidence
+    E002["E002: Person standing near the wall"]:::evidence
+    E010["E010: Corridor"]:::evidence
+    E011["E011: Dim lighting"]:::evidence
+    E003["E003: Person approaching from the background"]:::evidence
+    E007["E007: Contact between two people"]:::evidence
+    E004["E004: Person on the ground"]:::evidence
+    E008["E008: Person falling to the ground"]:::evidence
+    E005["E005: Person running away"]:::evidence
+    E009["E009: Person running away from the scene"]:::evidence
+    E006["E006: Person walking past the scene"]:::evidence
+    R001["R001: [causal_sequence] Following contact between two people"]:::relation
+    R002["R002: [departure] Person runs away after another person fall"]:::relation
+    H1["H1: suspicious_behavior (72%)"]:::hypothesis
+    V1["Verifier: REJECT (Δ-0.72)"]:::verification
+    DECISION["Escalation: LOG_ONLY"]:::decision
+    REPORT["Report: NORMAL"]:::report
+    E001 -->|involved_in| R001
+    E002 -->|involved_in| R001
+    E007 -->|involved_in| R001
+    E008 -->|involved_in| R001
+    E004 -->|involved_in| R002
+    E005 -->|involved_in| R002
+    E009 -->|involved_in| R002
+    E001 -->|supports| H1
+    E002 -->|supports| H1
+    E010 -->|supports| H1
+    R002 -->|supports| H1
+    H1 -->|reject| V1
+    E001 -->|weak| V1
+    E002 -->|weak| V1
+    E010 -->|weak| V1
+    DECISION -->|generates| REPORT
+    classDef evidence     fill:#3498db,color:#fff,stroke:#2980b9
+    classDef relation     fill:#1abc9c,color:#fff,stroke:#16a085
+    classDef hypothesis   fill:#e67e22,color:#fff,stroke:#d35400
+    classDef verification fill:#9b59b6,color:#fff,stroke:#8e44ad
+    classDef decision     fill:#e74c3c,color:#fff,stroke:#c0392b
+    classDef report       fill:#27ae60,color:#fff,stroke:#229954

@@ -1,0 +1,329 @@
+{
+  "people": [
+    {
+      "id": 1,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in white shirt near counter",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in green shirt near entrance",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in black shirt near counter",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 4,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in pink shirt near tables",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 5,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in white shirt near tables",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "objects": [
+    {
+      "id": 6,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "object",
+      "description": "Chair near tables",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "actions": [
+    {
+      "id": 7,
+      "timestamp": 6.0,
+      "frame_index": 3,
+      "type": "action",
+      "description": "Person in white shirt moves towards person in green shirt",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 8,
+      "timestamp": 10.0,
+      "frame_index": 5,
+      "type": "action",
+      "description": "Person in white shirt falls to the ground",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 9,
+      "timestamp": 12.0,
+      "frame_index": 6,
+      "type": "action",
+      "description": "Person in black shirt moves towards fallen person",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 10,
+      "timestamp": 14.0,
+      "frame_index": 7,
+      "type": "action",
+      "description": "Person in white shirt stands up",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 11,
+      "timestamp": 18.0,
+      "frame_index": 9,
+      "type": "action",
+      "description": "Person in white shirt picks up chair",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "locations": [
+    {
+      "id": 12,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Counter area",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 13,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Entrance area",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 14,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Table area",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "environment": [
+    {
+      "id": 15,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "environment",
+      "description": "Indoor setting with tables and chairs",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "uncertain_observations": [],
+  "timeline": [
+    {
+      "id": 1,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in white shirt near counter",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in green shirt near entrance",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in black shirt near counter",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 4,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in pink shirt near tables",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 5,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "person",
+      "description": "Person in white shirt near tables",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 6,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "object",
+      "description": "Chair near tables",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 12,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Counter area",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 13,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Entrance area",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 14,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "location",
+      "description": "Table area",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 15,
+      "timestamp": 0.0,
+      "frame_index": 0,
+      "type": "environment",
+      "description": "Indoor setting with tables and chairs",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 7,
+      "timestamp": 6.0,
+      "frame_index": 3,
+      "type": "action",
+      "description": "Person in white shirt moves towards person in green shirt",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 8,
+      "timestamp": 10.0,
+      "frame_index": 5,
+      "type": "action",
+      "description": "Person in white shirt falls to the ground",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 9,
+      "timestamp": 12.0,
+      "frame_index": 6,
+      "type": "action",
+      "description": "Person in black shirt moves towards fallen person",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 10,
+      "timestamp": 14.0,
+      "frame_index": 7,
+      "type": "action",
+      "description": "Person in white shirt stands up",
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 11,
+      "timestamp": 18.0,
+      "frame_index": 9,
+      "type": "action",
+      "description": "Person in white shirt picks up chair",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "relations": [
+    {
+      "id": 1,
+      "timestamp_start": 6.0,
+      "timestamp_end": 10.0,
+      "relation_type": "causal_sequence",
+      "description": "Person in white shirt moves towards person in green shirt and then falls to the ground",
+      "involved_evidence": [
+        1,
+        2,
+        8
+      ],
+      "confidence": 0.85,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp_start": 10.0,
+      "timestamp_end": 14.0,
+      "relation_type": "state_change",
+      "description": "Person in white shirt falls and then stands up",
+      "involved_evidence": [
+        1,
+        8,
+        10
+      ],
+      "confidence": 0.8,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp_start": 14.0,
+      "timestamp_end": 18.0,
+      "relation_type": "interaction",
+      "description": "Person in white shirt picks up chair",
+      "involved_evidence": [
+        1,
+        6,
+        11
+      ],
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ]
+}

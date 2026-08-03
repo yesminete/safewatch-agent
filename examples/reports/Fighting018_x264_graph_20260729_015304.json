@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "node_id": "E001",
+      "node_type": "evidence",
+      "label": "E001: Person standing in the foreground, holding a bag.",
+      "metadata": {
+        "timestamp": 8.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E002",
+      "node_type": "evidence",
+      "label": "E002: Person kneeling on the ground.",
+      "metadata": {
+        "timestamp": 8.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E003",
+      "node_type": "evidence",
+      "label": "E003: Person standing in the background, near the wall.",
+      "metadata": {
+        "timestamp": 8.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E005",
+      "node_type": "evidence",
+      "label": "E005: Underground passageway.",
+      "metadata": {
+        "timestamp": 8.0,
+        "confidence": 0.9,
+        "type": "location"
+      }
+    },
+    {
+      "node_id": "E006",
+      "node_type": "evidence",
+      "label": "E006: Dim lighting, camera angle from the side.",
+      "metadata": {
+        "timestamp": 8.0,
+        "confidence": 0.9,
+        "type": "environment"
+      }
+    },
+    {
+      "node_id": "E004",
+      "node_type": "evidence",
+      "label": "E004: Person on the ground.",
+      "metadata": {
+        "timestamp": 12.0,
+        "confidence": 0.9,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "R001",
+      "node_type": "relation",
+      "label": "R001: [causal_sequence] Person kneeling on the ground at 8s is on the ground at …",
+      "metadata": {
+        "type": "causal_sequence",
+        "timestamp_start": 8.0,
+        "timestamp_end": 12.0,
+        "confidence": 0.85
+      }
+    },
+    {
+      "node_id": "H1",
+      "node_type": "hypothesis",
+      "label": "H1: unknown (0%)",
+      "metadata": {
+        "confidence": 0.0,
+        "incident_type": "unknown"
+      }
+    },
+    {
+      "node_id": "V1",
+      "node_type": "verification",
+      "label": "Verifier: REJECT (Δ+0.00)",
+      "metadata": {
+        "decision": "reject",
+        "final_confidence": 0.0,
+        "confidence_delta": 0.0,
+        "evidence_strength": "weak"
+      }
+    },
+    {
+      "node_id": "DECISION",
+      "node_type": "decision",
+      "label": "Escalation: LOG_ONLY",
+      "metadata": {
+        "level": "log_only",
+        "urgency_seconds": null
+      }
+    },
+    {
+      "node_id": "REPORT",
+      "node_type": "report",
+      "label": "Report: NORMAL",
+      "metadata": {
+        "incident_type": "normal"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_id": "E002",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E004",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "H1",
+      "to_id": "V1",
+      "label": "reject"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "DECISION",
+      "to_id": "REPORT",
+      "label": "generates"
+    }
+  ]
+}

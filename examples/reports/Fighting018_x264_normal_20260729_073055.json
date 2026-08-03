@@ -1,0 +1,17 @@
+{
+  "incident_type": "normal",
+  "severity": "low",
+  "start_timestamp": 0.0,
+  "end_timestamp": 20.0,
+  "summary": "No suspicious activity detected. The scene appears normal based on available evidence and relations.",
+  "evidence": [
+    "No strong evidence \u2014 see decision log."
+  ],
+  "confidence": 0.75,
+  "false_alarm_likelihood": "medium",
+  "recommended_action": "Reviewer node failed. Manual review recommended.",
+  "needs_human_review": false,
+  "privacy_status": "raw",
+  "analyzed_frame_count": 12,
+  "scene_context": "Dimly lit corridor"
+}

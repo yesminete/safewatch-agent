@@ -1,0 +1,221 @@
+{
+  "nodes": [
+    {
+      "node_id": "E001",
+      "node_type": "evidence",
+      "label": "E001: Person in dark clothing running towards the gas station",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E002",
+      "node_type": "evidence",
+      "label": "E002: Person standing near the gas pump",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E003",
+      "node_type": "evidence",
+      "label": "E003: Gas pump",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.95,
+        "type": "object"
+      }
+    },
+    {
+      "node_id": "E005",
+      "node_type": "evidence",
+      "label": "E005: Running",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E007",
+      "node_type": "evidence",
+      "label": "E007: Gas station",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.95,
+        "type": "location"
+      }
+    },
+    {
+      "node_id": "E008",
+      "node_type": "evidence",
+      "label": "E008: Nighttime with artificial lighting",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "environment"
+      }
+    },
+    {
+      "node_id": "E006",
+      "node_type": "evidence",
+      "label": "E006: Person near gas pump falls to the ground",
+      "metadata": {
+        "timestamp": 10.0,
+        "confidence": 0.85,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E004",
+      "node_type": "evidence",
+      "label": "E004: Vehicle approaching the gas station",
+      "metadata": {
+        "timestamp": 32.0,
+        "confidence": 0.9,
+        "type": "object"
+      }
+    },
+    {
+      "node_id": "R001",
+      "node_type": "relation",
+      "label": "R001: [convergence] Person in dark clothing runs towards person near gas pump",
+      "metadata": {
+        "type": "convergence",
+        "timestamp_start": 0.0,
+        "timestamp_end": 10.0,
+        "confidence": 0.88
+      }
+    },
+    {
+      "node_id": "R002",
+      "node_type": "relation",
+      "label": "R002: [causal_sequence] Following convergence, person near gas pump falls to the…",
+      "metadata": {
+        "type": "causal_sequence",
+        "timestamp_start": 10.0,
+        "timestamp_end": 14.0,
+        "confidence": 0.85
+      }
+    },
+    {
+      "node_id": "R003",
+      "node_type": "relation",
+      "label": "R003: [convergence] Vehicle approaches the gas station",
+      "metadata": {
+        "type": "convergence",
+        "timestamp_start": 32.0,
+        "timestamp_end": 38.0,
+        "confidence": 0.9
+      }
+    },
+    {
+      "node_id": "H1",
+      "node_type": "hypothesis",
+      "label": "H1: suspicious_behavior (72%)",
+      "metadata": {
+        "confidence": 0.7200000000000001,
+        "incident_type": "suspicious_behavior"
+      }
+    },
+    {
+      "node_id": "V1",
+      "node_type": "verification",
+      "label": "Verifier: REJECT (Δ-0.20)",
+      "metadata": {
+        "decision": "reject",
+        "final_confidence": 0.52,
+        "confidence_delta": -0.2,
+        "evidence_strength": "weak"
+      }
+    },
+    {
+      "node_id": "DECISION",
+      "node_type": "decision",
+      "label": "Escalation: LOG_ONLY",
+      "metadata": {
+        "level": "log_only",
+        "urgency_seconds": null
+      }
+    },
+    {
+      "node_id": "REPORT",
+      "node_type": "report",
+      "label": "Report: NORMAL",
+      "metadata": {
+        "incident_type": "normal"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_id": "E001",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E002",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E002",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E006",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E004",
+      "to_id": "R003",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E007",
+      "to_id": "R003",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "E002",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "E003",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "R003",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "H1",
+      "to_id": "V1",
+      "label": "reject"
+    },
+    {
+      "from_id": "E003",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "DECISION",
+      "to_id": "REPORT",
+      "label": "generates"
+    }
+  ]
+}

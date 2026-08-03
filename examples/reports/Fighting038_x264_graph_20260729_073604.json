@@ -1,0 +1,316 @@
+{
+  "nodes": [
+    {
+      "node_id": "E001",
+      "node_type": "evidence",
+      "label": "E001: Person in white shirt near counter",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E002",
+      "node_type": "evidence",
+      "label": "E002: Person in green shirt near entrance",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E003",
+      "node_type": "evidence",
+      "label": "E003: Person in black shirt near counter",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E004",
+      "node_type": "evidence",
+      "label": "E004: Person in pink shirt near tables",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E005",
+      "node_type": "evidence",
+      "label": "E005: Person in white shirt near tables",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "person"
+      }
+    },
+    {
+      "node_id": "E006",
+      "node_type": "evidence",
+      "label": "E006: Chair near tables",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "object"
+      }
+    },
+    {
+      "node_id": "E012",
+      "node_type": "evidence",
+      "label": "E012: Counter area",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "location"
+      }
+    },
+    {
+      "node_id": "E013",
+      "node_type": "evidence",
+      "label": "E013: Entrance area",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "location"
+      }
+    },
+    {
+      "node_id": "E014",
+      "node_type": "evidence",
+      "label": "E014: Table area",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "location"
+      }
+    },
+    {
+      "node_id": "E015",
+      "node_type": "evidence",
+      "label": "E015: Indoor setting with tables and chairs",
+      "metadata": {
+        "timestamp": 0.0,
+        "confidence": 0.9,
+        "type": "environment"
+      }
+    },
+    {
+      "node_id": "E007",
+      "node_type": "evidence",
+      "label": "E007: Person in white shirt moves towards person in green shirt",
+      "metadata": {
+        "timestamp": 6.0,
+        "confidence": 0.8,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E008",
+      "node_type": "evidence",
+      "label": "E008: Person in white shirt falls to the ground",
+      "metadata": {
+        "timestamp": 10.0,
+        "confidence": 0.9,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E009",
+      "node_type": "evidence",
+      "label": "E009: Person in black shirt moves towards fallen person",
+      "metadata": {
+        "timestamp": 12.0,
+        "confidence": 0.8,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E010",
+      "node_type": "evidence",
+      "label": "E010: Person in white shirt stands up",
+      "metadata": {
+        "timestamp": 14.0,
+        "confidence": 0.8,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "E011",
+      "node_type": "evidence",
+      "label": "E011: Person in white shirt picks up chair",
+      "metadata": {
+        "timestamp": 18.0,
+        "confidence": 0.9,
+        "type": "action"
+      }
+    },
+    {
+      "node_id": "R001",
+      "node_type": "relation",
+      "label": "R001: [causal_sequence] Person in white shirt moves towards person in green shir…",
+      "metadata": {
+        "type": "causal_sequence",
+        "timestamp_start": 6.0,
+        "timestamp_end": 10.0,
+        "confidence": 0.85
+      }
+    },
+    {
+      "node_id": "R002",
+      "node_type": "relation",
+      "label": "R002: [state_change] Person in white shirt falls and then stands up",
+      "metadata": {
+        "type": "state_change",
+        "timestamp_start": 10.0,
+        "timestamp_end": 14.0,
+        "confidence": 0.8
+      }
+    },
+    {
+      "node_id": "R003",
+      "node_type": "relation",
+      "label": "R003: [interaction] Person in white shirt picks up chair",
+      "metadata": {
+        "type": "interaction",
+        "timestamp_start": 14.0,
+        "timestamp_end": 18.0,
+        "confidence": 0.9
+      }
+    },
+    {
+      "node_id": "H1",
+      "node_type": "hypothesis",
+      "label": "H1: suspicious_behavior (72%)",
+      "metadata": {
+        "confidence": 0.7200000000000001,
+        "incident_type": "suspicious_behavior"
+      }
+    },
+    {
+      "node_id": "V1",
+      "node_type": "verification",
+      "label": "Verifier: REJECT (Δ-0.72)",
+      "metadata": {
+        "decision": "reject",
+        "final_confidence": 0.0,
+        "confidence_delta": -0.7200000000000001,
+        "evidence_strength": "weak"
+      }
+    },
+    {
+      "node_id": "DECISION",
+      "node_type": "decision",
+      "label": "Escalation: LOG_ONLY",
+      "metadata": {
+        "level": "log_only",
+        "urgency_seconds": null
+      }
+    },
+    {
+      "node_id": "REPORT",
+      "node_type": "report",
+      "label": "Report: NORMAL",
+      "metadata": {
+        "incident_type": "normal"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_id": "E001",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E002",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E008",
+      "to_id": "R001",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E008",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E010",
+      "to_id": "R002",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "R003",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E006",
+      "to_id": "R003",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E011",
+      "to_id": "R003",
+      "label": "involved_in"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "E002",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "E003",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "R003",
+      "to_id": "H1",
+      "label": "supports"
+    },
+    {
+      "from_id": "H1",
+      "to_id": "V1",
+      "label": "reject"
+    },
+    {
+      "from_id": "E001",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "E002",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "E003",
+      "to_id": "V1",
+      "label": "weak"
+    },
+    {
+      "from_id": "DECISION",
+      "to_id": "REPORT",
+      "label": "generates"
+    }
+  ]
+}

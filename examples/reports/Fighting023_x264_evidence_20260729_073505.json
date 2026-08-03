@@ -1,0 +1,206 @@
+{
+  "people": [
+    {
+      "id": 1,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "person",
+      "description": "Person wearing dark clothing and a white cap entering through the door.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 8.0,
+      "frame_index": 5,
+      "type": "person",
+      "description": "Person in a white shirt confronting the person in dark clothing.",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "objects": [
+    {
+      "id": 3,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "object",
+      "description": "Bag held by the person in dark clothing.",
+      "confidence": 0.85,
+      "source": "observer"
+    }
+  ],
+  "actions": [
+    {
+      "id": 4,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "action",
+      "description": "Person in dark clothing walking towards the entrance.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 5,
+      "timestamp": 8.0,
+      "frame_index": 5,
+      "type": "action",
+      "description": "Confrontation between the two individuals.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 6,
+      "timestamp": 12.0,
+      "frame_index": 6,
+      "type": "action",
+      "description": "Person in white shirt restraining the person in dark clothing.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 7,
+      "timestamp": 16.0,
+      "frame_index": 8,
+      "type": "action",
+      "description": "Person in dark clothing moving towards the exit.",
+      "confidence": 0.85,
+      "source": "observer"
+    }
+  ],
+  "locations": [
+    {
+      "id": 8,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "location",
+      "description": "Entrance area of the supermarket.",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "environment": [
+    {
+      "id": 9,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "environment",
+      "description": "Indoor lighting, clear visibility.",
+      "confidence": 0.9,
+      "source": "observer"
+    }
+  ],
+  "uncertain_observations": [],
+  "timeline": [
+    {
+      "id": 1,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "person",
+      "description": "Person wearing dark clothing and a white cap entering through the door.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 3,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "object",
+      "description": "Bag held by the person in dark clothing.",
+      "confidence": 0.85,
+      "source": "observer"
+    },
+    {
+      "id": 4,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "action",
+      "description": "Person in dark clothing walking towards the entrance.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 8,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "location",
+      "description": "Entrance area of the supermarket.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 9,
+      "timestamp": 4.0,
+      "frame_index": 3,
+      "type": "environment",
+      "description": "Indoor lighting, clear visibility.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp": 8.0,
+      "frame_index": 5,
+      "type": "person",
+      "description": "Person in a white shirt confronting the person in dark clothing.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 5,
+      "timestamp": 8.0,
+      "frame_index": 5,
+      "type": "action",
+      "description": "Confrontation between the two individuals.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 6,
+      "timestamp": 12.0,
+      "frame_index": 6,
+      "type": "action",
+      "description": "Person in white shirt restraining the person in dark clothing.",
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 7,
+      "timestamp": 16.0,
+      "frame_index": 8,
+      "type": "action",
+      "description": "Person in dark clothing moving towards the exit.",
+      "confidence": 0.85,
+      "source": "observer"
+    }
+  ],
+  "relations": [
+    {
+      "id": 1,
+      "timestamp_start": 8.0,
+      "timestamp_end": 12.0,
+      "relation_type": "spatial_contact",
+      "description": "Physical contact between the person in white shirt and the person in dark clothing.",
+      "involved_evidence": [
+        1,
+        2
+      ],
+      "confidence": 0.9,
+      "source": "observer"
+    },
+    {
+      "id": 2,
+      "timestamp_start": 12.0,
+      "timestamp_end": 16.0,
+      "relation_type": "state_change",
+      "description": "Person in dark clothing moves from being restrained to moving towards the exit.",
+      "involved_evidence": [
+        1,
+        6,
+        7
+      ],
+      "confidence": 0.85,
+      "source": "observer"
+    }
+  ]
+}

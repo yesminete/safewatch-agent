@@ -1,0 +1,47 @@
+flowchart TD
+    E001["E001: Person in white shirt near counter"]:::evidence
+    E002["E002: Person in green shirt near entrance"]:::evidence
+    E003["E003: Person in black shirt near counter"]:::evidence
+    E004["E004: Person in pink shirt near tables"]:::evidence
+    E005["E005: Person in white shirt near tables"]:::evidence
+    E006["E006: Chair near tables"]:::evidence
+    E012["E012: Counter area"]:::evidence
+    E013["E013: Entrance area"]:::evidence
+    E014["E014: Table area"]:::evidence
+    E015["E015: Indoor setting with tables and chairs"]:::evidence
+    E007["E007: Person in white shirt moves towards person in green sh"]:::evidence
+    E008["E008: Person in white shirt falls to the ground"]:::evidence
+    E009["E009: Person in black shirt moves towards fallen person"]:::evidence
+    E010["E010: Person in white shirt stands up"]:::evidence
+    E011["E011: Person in white shirt picks up chair"]:::evidence
+    R001["R001: [causal_sequence] Person in white shirt moves towards "]:::relation
+    R002["R002: [state_change] Person in white shirt falls and then st"]:::relation
+    R003["R003: [interaction] Person in white shirt picks up chair"]:::relation
+    H1["H1: suspicious_behavior (72%)"]:::hypothesis
+    V1["Verifier: REJECT (Δ-0.72)"]:::verification
+    DECISION["Escalation: LOG_ONLY"]:::decision
+    REPORT["Report: NORMAL"]:::report
+    E001 -->|involved_in| R001
+    E002 -->|involved_in| R001
+    E008 -->|involved_in| R001
+    E001 -->|involved_in| R002
+    E008 -->|involved_in| R002
+    E010 -->|involved_in| R002
+    E001 -->|involved_in| R003
+    E006 -->|involved_in| R003
+    E011 -->|involved_in| R003
+    E001 -->|supports| H1
+    E002 -->|supports| H1
+    E003 -->|supports| H1
+    R003 -->|supports| H1
+    H1 -->|reject| V1
+    E001 -->|weak| V1
+    E002 -->|weak| V1
+    E003 -->|weak| V1
+    DECISION -->|generates| REPORT
+    classDef evidence     fill:#3498db,color:#fff,stroke:#2980b9
+    classDef relation     fill:#1abc9c,color:#fff,stroke:#16a085
+    classDef hypothesis   fill:#e67e22,color:#fff,stroke:#d35400
+    classDef verification fill:#9b59b6,color:#fff,stroke:#8e44ad
+    classDef decision     fill:#e74c3c,color:#fff,stroke:#c0392b
+    classDef report       fill:#27ae60,color:#fff,stroke:#229954
